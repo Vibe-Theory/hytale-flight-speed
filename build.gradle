@@ -1,0 +1,28 @@
+plugins {
+    id 'java'
+}
+
+group = 'dev.flightspeed'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    compileOnly files('D:/CodeProjects/hytale-server-2026.01.13/Server/HytaleServer.jar')
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
+jar {
+    archiveBaseName = 'FlightSpeed'
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}

@@ -1,0 +1,20 @@
+{
+  "Group": "dev.flightspeed",
+  "Name": "FlightSpeed",
+  "Version": "1.0.0",
+  "Description": "Adds /flyspeed command to adjust flight speed",
+  "Authors": [
+    {
+      "Name": "matth",
+      "Email": "",
+      "Url": ""
+    }
+  ],
+  "Website": "",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "Main": "dev.lifeofquality.LifeOfQualityPlugin"
+}
