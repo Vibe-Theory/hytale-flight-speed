@@ -1,4 +1,4 @@
-package dev.lifeofquality;
+package dev.flightspeed;
 
 import com.hypixel.hytale.server.core.command.system.CommandSender;
 

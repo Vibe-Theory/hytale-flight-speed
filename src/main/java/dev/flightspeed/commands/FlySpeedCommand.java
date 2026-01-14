@@ -1,4 +1,4 @@
-package dev.lifeofquality.commands;
+package dev.flightspeed.commands;
 
 import com.hypixel.hytale.component.Ref;
 import com.hypixel.hytale.component.Store;
@@ -13,7 +13,7 @@ import com.hypixel.hytale.server.core.entity.entities.player.movement.MovementMa
 import com.hypixel.hytale.server.core.universe.PlayerRef;
 import com.hypixel.hytale.server.core.universe.world.World;
 import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
-import dev.lifeofquality.Permissions;
+import dev.flightspeed.Permissions;
 
 import javax.annotation.Nonnull;
 
